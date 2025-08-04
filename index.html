@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+    body {
+        border: 1px solid #ddd;
+        margin: 5px;
+        overflow: hidden;
+        width: 90vw;
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+    }
+
+    /* //// */
+
+	section {
+		--img-width: 175;
+		--img-height: 36;
+		--img-height-full: 1764;
+
+		width: calc(var(--img-width) * 1px);
+		height: calc(var(--img-height) * 1px);
+		position: relative;
+		
+		div {
+			width: 100%;
+			height: 100%;
+			background: url(signline.png);
+
+			position: absolute;
+			inset: 0;
+			animation: sign calc( (var(--img-height-full) / var(--img-height) - 1) / 60 * 1s * 5 ) steps( calc( var(--img-height-full) / var(--img-height) - 1 ) ) forwards;
+			
+			&.removeAni {animation: none !important;}
+		}
+		
+		i {
+			position: absolute;
+			width: 10px;
+			aspect-ratio: 1;
+			transition: .1s;
+			user-select: none;
+		}
+		
+		p {
+			position: absolute;
+			right: 0;
+			bottom: -20px;
+			font-size: 10px;
+			border: 1px solid #ccc;
+			color: #555;
+			border-radius: 5px;
+			padding: 1px 5px;
+			margin: 0;
+			cursor: pointer;
+			display: none;
+		}
+		
+		svg {
+			display: none;
+			position: absolute;
+			inset: 0;
+			width: 175px;
+			height: 36px;
+		}
+	}
+	@keyframes sign {
+		to {background-position-y: calc( ( var(--img-height) - var(--img-height-full) ) * 1px );}
+	}
+
+    </style>
+</head>
+
+<body>
+
+	<section>
+		<?xml version="1.0" encoding="UTF-8"?>
+		<svg id="_레이어_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 173.6 35.2">
+			<path d="
+			M18.2,18.1l-1.1,2.2-1.1,1.1-3.2,1.1h-4.3l-3.2-1.1-1.1-1.1-.3-.4-1.5,1.5-2.1,1-.2-.4,2.1-1,1.5-1.5-1.6-2.4v-2.1h.5v2l1.5,2.2.2-.2,2.9-3.9c.1-.1.3-.5.7-1.1.4-.6.9-1.4,1.6-2.4l1.3-2.6-1.3-1.3-1.1-2.2v-2.2l1.1-2.2L10.5,0h1.2l1.2,1.2v3.3l-1.1,3.2-.6,1.3.6.6,3.1,2.1,2.1,2.1,1.1,2.2v2.2h0ZM17.7,18v-2l-1-2-2.1-2.1-3.2-2.1-.5-.5-1.3,2.5c-.2.3-.5.8-.9,1.4s-.9,1.3-1.4,2.1c-.3.4-.7.9-1.2,1.5s-1.1,1.4-1.8,2.3l-.3.3.3.5,1,1,3.1,1h4.1l3.1-1,1-1,1-2h0ZM12.5,4.4V1.4l-.9-.9h-.9l-.9,1-1,2v2l1,2,1.1,1.1.6-1.1,1-3.1h0Z
+			M30.8,17.1l-2.1,4.3-2.2,1.1h-2.2l-2.2-1.1-1.1-2.2v-3.3l1.1-2.2,2.2-1.1h1.2l1.2,1.2v2.3l-2.2,3.3-2.1,1.1-.2-.4,2.1-1,2-3v-1.9l-.9-.9h-.9l-2,1-1,2v3l1,2,2,1h2l2-1,2.1-4.1.4.2h0Z
+			M44.4,17.2l-1.1,1.1-2.2,1.1h-2.5l-.4,1-2.4,2.2h-2.3l-2.2-1.1-1.1-2.2v-2.2l1.1-2.2,1.1-1.1,2.2-1.1h2.2l1.4,1.1.9,2.2v2.2l-.3.8h2.1l2-1,1-1,.3.4h0ZM38.2,19.4h-.3l-1.2-1.1-1.1-2.2v-2.3l.7-.7h-1.5l-2,1-1,1-1,2v2l1,2,2,1h2l2.1-2,.3-.7h0ZM38.7,18v-2l-.8-2-1-.9-.8.8v1.9l1,2,.9,1h.4l.3-.9h0Z
+			M88.6,11.8l-1,5.3-1.1,2.2-2.2,2.1-3.2,1.1h-4.3l-3.2-1.1-1.4-1.4-1.4,1.4-2.1,1-.2-.4,2.1-1,1.4-1.4-.4-.4-1.1-2.2v-2.1h.5v2l1,2,.3.3,2.5-2.4,3.1-5.2.6-2.1-1.6-.8-1.1-2.2v-3.3l1.1-2.2L77.7,0h1.2l1.2,1.2v3.3l-1.4,4.9h.2c0,0,4.1,0,4.1,0l3.1-1,1-1,1.5-3v7.4h0ZM88.1,11.8v-5.3l-.6,1.2-1.1,1.1-3.2,1.1h-4.5c0,0-.6,1.9-.6,1.9l-3.2,5.3-2.5,2.5,1.4,1.4,3.1,1h4.1l3.1-1,2-2,1-2,1.1-5.2h0ZM79.7,4.4V1.4l-.9-.9h-.9l-.9,1-1,2v3l1,2,1.4.7,1.3-4.8h0Z
+			M100.1,17.1l-2.1,3.2-1.1,1.1-2.2,1.1h-1.2l-1.2-1.2v-2.2l1-3.2-.6,1.2-.4-.2,2.1-4.2.4.2-2.1,6.2v2l.9.9h.9l2-1,1-1,2.1-3.1s.4.2.4.2ZM96.7,10l-.7.7c-.2.2-.5.2-.7,0l-.7-.7c-.2-.2-.2-.5,0-.7l.7-.7c.2-.2.5-.2.7,0l.7.7c.2.2.2.5,0,.7ZM96.4,9.6l-.7-.7-.7.7.7.7.7-.7Z
+			M113.6,19.4l-4.2,2.1-.8.5v.3c0,0,2,3,2,3l-.4.2-1.8-2.7-3,9-1.1,2.2-2.3,1.2-1.2-1.3v-2.2l1.1-3.2,2.1-3.2,2.1-2.1,1.8-1.2-1.9-4.8-1.1-5.3v-7.4l1.1-3.3L108.2,0h2.3l1.2,1.2,1.1,3.2v3.2l-1.1,5.3-2.8,8.3.3-.2,4.2-2.1.2.4h0ZM108,22.4l-1.7,1.1-2.1,2.1-2.1,3.1-1,3.1v2l.9.8,1.8-.9,1-2,3.1-9.2h0ZM112.2,7.6v-3.1l-1-3.1-.9-.9h-1.9l-2,1-1,3v7.3l1.1,5.2,1.8,4.6,2.9-8.8,1.1-5.2h0Z
+			M125.3,17.1l-2.1,4.3-2.2,1.1h-2.2l-2.2-1.1-1.1-2.2v-3.3l1.1-2.2,2.2-1.1h1.2l1.2,1.2v2.3l-2.2,3.3-2.1,1.1-.2-.4,2.1-1,2-3v-1.9l-.9-.9h-.9l-2,1-1,2v3l1,2,2,1h2l2-1,2.1-4.1.4.2h0Z
+			M138.9,17.2l-1.1,1.1-2.2,1.1h-2.5l-.4,1-2.4,2.2h-2.3l-2.2-1.1-1.1-2.2v-2.2l1.1-2.2,1.1-1.1,2.2-1.1h2.2l1.4,1.1.9,2.2v2.2l-.3.8h2.1l2-1,1-1,.4.4h0ZM132.6,19.4h-.3l-1.2-1.1-1.1-2.2v-2.3l.7-.7h-1.5l-2,1-1,1-1,2v2l1,2,2,1h1.9l2.1-2,.3-.7h0ZM133.2,18v-2l-.8-2-1.1-.9-.8.8v1.9l1,2,.9,1h.4l.4-.9h0Z
+			M157.9,17.1l-2.1,3.2-1.1,1.1-2,1.1h-1.4l-1.2-1.2v-2.2l1.1-3.2v-2l-.9-.9h-1.9l-2,1-3.1,5.2-1,3.1-.5-.2,2.1-6.2v-2l-.9-.8-1.9.9-2.1,3.1-.4-.2,2.1-3.2,2.3-1.2,1.2,1.3v2.2l-.4,1.1,2.1-3.4,2.2-1.1h2.3l1.2,1.2v2.2l-1.1,3.1v2l.9.9h1.1l1.8-1,1-1,2.1-3.1.4.2h0Z
+			M173.6,17.2l-3.2,3.1-3.2,2.1-2.1,1-.4.2-2.7,8-1.1,2.2-2.3,1.2-1.2-1.3v-2.2l1.1-3.2,3.2-3.2,2.6-1.8.7-2-2,1h-2.2l-2.2-1.1-1.1-2.2v-2.2l1.1-2.2,1.1-1.1,2.2-1.1h2.2l2.2,1.1.8,1.7.8-2.6.5.2-2.4,7.2.2.2-.5.5-.7,2.2,2-1,3.1-2.1,3.1-3.1.4.4h0ZM166.9,16l-1-2-2-1h-2l-2,1-1,1-1,2v2l1,2,2,1h2l2-1,.5-.5,1.5-4.6h0ZM164.2,24.2l-2.1,1.4-3.1,3.1-1,3.1v2l.9.8,1.9-.9,1-2,2.5-7.4h0Z
+			"/>
+		</svg>
+		<div></div>
+		<i>🖋</i>
+		<p>Replay</p>
+	</section>
+
+</body>
+<script>
+
+	const parent = document.querySelector("section")
+	const path = parent.querySelector("path")
+	const sign = parent.querySelector("div")
+	const duration = getComputedStyle(sign).animationDuration.replace("s", "")
+	const pen = parent.querySelector("i")
+	const pBox = pen.getBoundingClientRect()
+	const replay = parent.querySelector("p")
+	
+	let startTime
+	let af
+
+	const setPen = (t = 0) => {
+		if(!startTime) startTime = t
+		t -= startTime
+
+		const point = path.getPointAtLength(t / duration)
+		pen.style.left = `${point.x}px`
+		pen.style.top = `${point.y - pBox.height}px`
+
+		if(duration * 1000 > t) af = requestAnimationFrame(setPen)
+		else {
+			startTime = 0
+			pen.style.left = "172px"
+			pen.style.top = "-1px"
+			replay.style.display = "block"
+			cancelAnimationFrame(af)
+			af = null
+		}
+	}
+	setPen()
+
+	replay.addEventListener("pointerdown", () => {
+		if(af) return
+		
+		sign.classList.add("removeAni")
+		replay.style.display = "none"
+		setTimeout(() => {
+			sign.classList.remove("removeAni")
+			setPen()
+		}, 10)
+	})
+
+</script>
+</html>
